@@ -1,440 +1,288 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-CL">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1020">
-  <title>Francisca Arredondo — Full Stack Developer</title>
-  <meta name="description" content="Portafolio de Francisca Arredondo, desarrolladora Full Stack especializada en React, TypeScript, Ruby on Rails, Node.js, Python y productos web completos.">
-  <meta property="og:title" content="Francisca Arredondo — Full Stack Developer">
-  <meta property="og:description" content="Aplicaciones web completas, desde la experiencia de usuario hasta la API, los datos y el despliegue.">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101525">
+  <meta name="description" content="Francisca Arredondo, desarrolladora Full Stack Junior titulada de Duoc UC. Experiencia en React y TypeScript, proyectos con Ruby on Rails, PostgreSQL, APIs REST y pruebas automatizadas.">
+  <meta property="og:title" content="Francisca Arredondo | Desarrolladora Full Stack Junior">
+  <meta property="og:description" content="Experiencia profesional, soluciones web y proyectos con código, documentación y demos.">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
   <meta property="og:url" content="https://franarredondom.github.io/Portafolio/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://franarredondom.github.io/Portafolio/">
+  <title>Francisca Arredondo | Desarrolladora Full Stack Junior</title>
   <style>
-    :root {
-      --ink: #eef2ff;
-      --muted: #a7b0c8;
-      --bg: #080c18;
-      --surface: #101729;
-      --surface-2: #151e34;
-      --line: rgba(255,255,255,.10);
-      --accent: #8b7cff;
-      --accent-2: #42d3b0;
-      --warm: #ffb45e;
-      --max: 1180px;
+    :root{color-scheme:dark;--bg:#0c101b;--panel:#141a2a;--panel-soft:#101625;--line:#2c354b;--text:#f2f4fa;--muted:#b3bed1;--subtle:#909eb7;--mint:#82e8cb;--violet:#af9cff;--accent:#ac98ff;--max:1160px}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:100px}
+    body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:3px solid var(--mint);outline-offset:5px;border-radius:4px}
+    a:hover{text-decoration:underline;text-underline-offset:4px}
+    img{display:block;max-width:100%;height:auto}
+    h1,h2,h3,p,figure{margin:0} h1,h2,h3{line-height:1.17;letter-spacing:-.035em}
+    h2{font-size:clamp(1.9rem,3.7vw,2.8rem)} h3{font-size:1.45rem} p{color:var(--muted)}
+    .wrap{width:min(calc(100% - 48px),var(--max));margin-inline:auto}
+    .skip{position:absolute;top:-100px;left:12px;background:var(--mint);color:#101525;padding:12px;z-index:20}.skip:focus{top:8px}
+    .header{position:sticky;top:0;z-index:10;background:#0c101bf5;border-bottom:1px solid #293145;backdrop-filter:blur(16px)}
+    .nav{display:flex;align-items:center;gap:24px;justify-content:space-between;min-height:70px}
+    .brand{display:flex;gap:11px;align-items:center;font-size:.92rem;font-weight:750;white-space:nowrap}
+    .mark{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:#25203d;border:1px solid #514775;color:#d6c8ff;letter-spacing:-.06em;font-size:1.05rem}
+    .navlinks{display:flex;gap:25px;align-items:center;font-size:.86rem;font-weight:600;color:var(--muted)}
+    .navlinks a:hover{color:var(--text)}
+    .navlinks .navcv{color:var(--mint);border:1px solid #38655e;padding:8px 13px;border-radius:8px;white-space:nowrap}
+    .hero{position:relative;overflow:hidden;padding:84px 0 72px;background:radial-gradient(ellipse at 86% 20%,#30274c66,transparent 50%),radial-gradient(ellipse at 6% 85%,#143c3540,transparent 48%)}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:56px}
+    .eyebrow{font-size:.76rem;text-transform:uppercase;letter-spacing:.115em;color:var(--mint);font-weight:750;line-height:1.5;margin-bottom:12px}
+    .hero h1{font-size:clamp(2.7rem,5.5vw,4.7rem);line-height:1.04;font-weight:780;letter-spacing:-.06em}
+    .hero-role{font-size:clamp(1.3rem,2.7vw,2rem);font-weight:680;color:var(--violet);margin-top:17px;line-height:1.3;letter-spacing:-.03em}
+    .hero-copy{font-size:1.06rem;margin-top:20px;max-width:610px;line-height:1.7}
+    .actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:25px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--mint);border:1px solid var(--mint);color:#0b2a24;border-radius:9px;padding:12px 18px;font-weight:750;font-size:.91rem;line-height:1.4;min-height:46px;transition:background .16s,border-color .16s}
+    .btn:hover{background:#a8f5df;text-decoration:none}
+    .btn.secondary{background:transparent;color:var(--text);border-color:#4b5872}
+    .btn.secondary:hover{background:#212a3d;border-color:var(--violet)}
+    .location{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.85rem;color:var(--subtle);margin-top:22px}
+    .dot{width:8px;height:8px;background:var(--mint);border-radius:50%;flex:none}
+    .hero-card{border:1px solid #42405a;border-radius:18px;background:linear-gradient(145deg,#22243a,#141b2b 70%);padding:27px;box-shadow:0 20px 70px #02061050}
+    .hero-card h2{font-size:1.55rem;margin-bottom:22px}
+    .hero-card dl{margin:0;display:grid;gap:17px}
+    .hero-card dl>div{border-top:1px solid #3b4358;padding-top:15px}
+    dt{color:var(--subtle);font-size:.76rem;font-weight:650;letter-spacing:.035em;margin-bottom:4px}
+    dd{margin:0;font-size:.98rem;font-weight:650;line-height:1.45}
+    .tags{display:flex;flex-wrap:wrap;gap:7px;padding:0;margin:0;list-style:none}
+    .tags li{padding:4px 9px;background:#202a3b;border:1px solid #344057;border-radius:6px;color:#d4def1;font-size:.76rem;font-weight:600;line-height:1.5}
+    .hero-card .tags{margin-top:21px}
+    .section{padding:64px 0;border-top:1px solid #20283a}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:26px}
+    .section-head>p{max-width:390px;font-size:.93rem}
+    .feature{border:1px solid #3a605d;border-radius:18px;background:linear-gradient(140deg,#18272d,#131b29 57%);padding:28px;overflow:hidden}
+    .feature-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.13fr);gap:27px;align-items:start}
+    .feature h3{font-size:clamp(2rem,3.4vw,2.75rem);margin:7px 0 6px}
+    .feature .subheading{color:var(--text);font-size:1.15rem;line-height:1.5;font-weight:650}
+    .feature .description{margin-top:13px}
+    .feature .tags{margin-top:16px}
+    .feature .actions{margin-top:20px}
+    .note{font-size:.8rem;line-height:1.55;color:var(--subtle);margin-top:12px}
+    .demo-label{display:inline-flex;gap:8px;align-items:center;font-size:.78rem;font-weight:700;color:var(--mint)}
+    .capture{background:#0c101a;border:1px solid #3c5861;padding:7px;border-radius:13px;overflow:hidden}
+    .capture img{border-radius:8px;width:100%;background:#f2f5f4}
+    .capture a{display:block;border-radius:8px;overflow:hidden}
+    figcaption{font-size:.76rem;color:var(--muted);padding:7px 5px 2px}
+    figcaption a{display:inline;color:var(--mint);text-decoration:underline}
+    .evidence{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#364753;border:1px solid #364753;border-radius:10px;overflow:hidden;margin-top:25px}
+    .evidence div{background:#111e29;padding:17px 18px;display:flex;flex-direction:column;gap:3px}
+    .evidence strong{font-size:1.5rem;color:var(--mint);letter-spacing:-.035em}
+    .evidence span{font-size:.82rem;color:var(--muted);line-height:1.4}
+    .case{margin-top:24px;border-top:1px solid #3a4957;padding-top:23px}
+    .case h4{font-size:1.04rem;margin:0 0 12px;color:var(--text)}
+    .case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+    .case-grid h5{margin:0 0 6px;color:var(--mint);font-size:.82rem}
+    .case-grid p{font-size:.89rem;line-height:1.6}
+    .case-links{display:flex;gap:8px 20px;flex-wrap:wrap;margin-top:18px;font-size:.86rem}
+    .text-link{font-weight:680;color:var(--mint);text-underline-offset:4px;text-decoration:underline}
+    .project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:17px}
+    .project{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:21px}
+    .project .type{font-size:.73rem;letter-spacing:.025em;font-weight:700;color:var(--violet);line-height:1.4;margin-bottom:8px}
+    .project h3{margin-bottom:9px;font-size:1.4rem}
+    .project p{font-size:.91rem;line-height:1.62;margin-bottom:15px}
+    .project .tags{margin-top:auto}
+    .project .links{display:flex;flex-wrap:wrap;gap:9px 15px;border-top:1px solid var(--line);padding-top:13px;margin-top:16px;font-size:.83rem;line-height:1.5}
+    .project .links .note{margin:0}
+    .project .project-status{margin-top:10px;margin-bottom:0;font-size:.76rem}
+    .experience-grid{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:16px;align-items:start}
+    .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+    .experience .company{display:flex;justify-content:space-between;gap:14px;align-items:baseline;flex-wrap:wrap}
+    .experience .company h3{font-size:1.5rem}
+    .date{font-size:.79rem;color:var(--subtle);font-weight:650}
+    .employer{margin-top:7px;color:var(--violet);font-size:.88rem;font-weight:650}
+    .experience p.description{margin-top:15px}
+    .contributions{margin:15px 0 19px;padding-left:20px;color:var(--muted);font-size:.93rem;line-height:1.6}
+    .contributions li+li{margin-top:8px}.contributions li::marker{color:var(--mint)}
+    .education h3{font-size:1.13rem;margin-bottom:6px;line-height:1.4}
+    .education .degree{font-weight:650;color:var(--text);margin-bottom:5px;line-height:1.45}
+    .education hr{border:0;border-top:1px solid var(--line);margin:19px 0}
+    .education p{font-size:.9rem}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+    .skill h3{font-size:1.15rem;margin-bottom:10px}
+    .skill p{font-size:.88rem;margin-bottom:12px;line-height:1.5}
+    .contact{display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap;border:1px solid #484163;background:linear-gradient(135deg,#242039,#131d2b);border-radius:16px;padding:32px}
+    .contact h2{font-size:clamp(1.7rem,3vw,2.2rem);max-width:640px}
+    .contact p{margin-top:10px}.contact .actions{margin:0}
+    .email{display:inline-block;font-size:.93rem;color:var(--mint);overflow-wrap:anywhere;margin-top:8px;text-decoration:underline}
+    footer{border-top:1px solid #232c3f;padding:25px 0 32px;font-size:.8rem;color:var(--subtle)}
+    .footer-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:980px){.hero-grid{gap:28px;grid-template-columns:1.4fr 1fr}.hero{padding:66px 0 58px}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.feature-top{gap:20px}.section-head{align-items:start}.navlinks{gap:16px}.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:760px){html{scroll-padding-top:122px}.wrap{width:min(calc(100% - 36px),var(--max))}.nav{flex-wrap:wrap;gap:9px 15px;padding:11px 0;min-height:auto}.navlinks{width:100%;gap:9px 17px;justify-content:space-between;flex-wrap:wrap;font-size:.78rem}.navlinks .navcv{padding:5px 9px}.brand{font-size:.85rem}.mark{width:30px;height:30px;font-size:.88rem}.hero-grid,.feature-top,.experience-grid{grid-template-columns:1fr}.hero{padding:45px 0}.hero-grid{gap:28px}.hero-card{padding:22px}.section{padding:45px 0}.section-head{display:block;margin-bottom:19px}.section-head>p{margin-top:9px}.feature{padding:21px}.case-grid{grid-template-columns:1fr;gap:15px}.case{margin-top:20px}.contact{padding:23px}.evidence strong{font-size:1.25rem}.evidence div{padding:12px}.evidence span{font-size:.75rem}}
+    @media(max-width:480px){.wrap{width:calc(100% - 28px)}.navlinks{justify-content:flex-start;gap:9px 14px}.hero h1{font-size:2.65rem}.hero-role{font-size:1.35rem}.hero-copy{font-size:.98rem}.project-grid,.skills-grid{grid-template-columns:1fr}.feature,.panel,.project{padding:18px}.evidence{grid-template-columns:1fr}.evidence div{flex-direction:row;align-items:center;gap:12px}.evidence strong{min-width:72px}.btn{padding:11px 14px}.contact .actions{width:100%}.contact .actions .btn{flex:1}.hero .actions .btn{flex:1}.capture{padding:4px}.navlinks .navcv{padding:4px 8px}
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      color: var(--ink);
-      background:
-        radial-gradient(circle at 85% 8%, rgba(139,124,255,.14), transparent 28rem),
-        radial-gradient(circle at 10% 38%, rgba(66,211,176,.07), transparent 25rem),
-        var(--bg);
-      font-family: "DM Sans", sans-serif;
-      line-height: 1.6;
-    }
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      opacity: .15;
-      background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
-      background-size: 44px 44px;
-      mask-image: linear-gradient(to bottom, black, transparent 75%);
-    }
-    a { color: inherit; text-decoration: none; }
-    button { font: inherit; }
-    .wrap { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }
-    .nav-shell {
-      position: sticky;
-      z-index: 10;
-      top: 0;
-      border-bottom: 1px solid var(--line);
-      background: rgba(8,12,24,.82);
-      backdrop-filter: blur(18px);
-    }
-    nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; letter-spacing: -.02em; }
-    .brand-mark {
-      display: grid;
-      width: 36px;
-      height: 36px;
-      place-items: center;
-      border-radius: 10px;
-      color: #080c18;
-      background: var(--accent-2);
-      font-family: "Manrope", sans-serif;
-      font-weight: 800;
-    }
-    .nav-links { display: flex; align-items: center; gap: 24px; color: var(--muted); font-size: .92rem; }
-    .nav-links a:hover, .text-link:hover { color: white; }
-    .nav-cta, .button {
-      display: inline-flex;
-      min-height: 44px;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 0 18px;
-      border: 1px solid transparent;
-      border-radius: 12px;
-      background: var(--accent);
-      color: white;
-      font-weight: 700;
-      transition: transform .2s ease, background .2s ease, border-color .2s ease;
-    }
-    .nav-cta { min-height: 38px; padding-inline: 14px; color: #080c18; background: var(--accent-2); }
-    .button:hover, .nav-cta:hover { transform: translateY(-2px); }
-    .button.secondary { border-color: var(--line); background: rgba(255,255,255,.035); }
-    .hero { padding: clamp(90px, 13vw, 160px) 0 100px; }
-    .hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: clamp(48px, 7vw, 96px); align-items: center; }
-    .eyebrow {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin: 0 0 20px;
-      color: var(--accent-2);
-      font-size: .78rem;
-      font-weight: 700;
-      letter-spacing: .15em;
-      text-transform: uppercase;
-    }
-    .eyebrow::before { content: ""; width: 28px; height: 1px; background: currentColor; }
-    h1, h2, h3 { margin: 0; font-family: "Manrope", sans-serif; line-height: 1.08; letter-spacing: -.045em; }
-    h1 { max-width: 850px; font-size: clamp(3rem, 7.1vw, 6.5rem); }
-    h1 span { color: var(--accent); }
-    .hero-copy { max-width: 700px; margin: 28px 0 0; color: var(--muted); font-size: clamp(1.05rem, 1.8vw, 1.24rem); }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
-    .availability {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-top: 30px;
-      color: var(--muted);
-      font-size: .9rem;
-    }
-    .availability i { width: 9px; height: 9px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 0 5px rgba(66,211,176,.12); }
-    .profile-card {
-      position: relative;
-      min-height: 410px;
-      overflow: hidden;
-      padding: 32px;
-      border: 1px solid var(--line);
-      border-radius: 28px;
-      background: linear-gradient(145deg, rgba(255,255,255,.08), rgba(255,255,255,.025));
-    }
-    .profile-card::after {
-      content: "FA";
-      position: absolute;
-      right: -20px;
-      bottom: -55px;
-      color: rgba(255,255,255,.035);
-      font-family: "Manrope", sans-serif;
-      font-size: 13rem;
-      font-weight: 800;
-      line-height: 1;
-    }
-    .profile-card .label { color: var(--muted); font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; }
-    .profile-card h2 { margin-top: 18px; font-size: 2rem; }
-    .profile-card p { color: var(--muted); }
-    .stack-list { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 42px; }
-    .chip { padding: 8px 11px; border: 1px solid var(--line); border-radius: 999px; color: #dbe0ef; background: rgba(8,12,24,.35); font-size: .82rem; }
-    section { scroll-margin-top: 90px; }
-    .section { padding: 100px 0; }
-    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 42px; }
-    .section-head h2 { max-width: 720px; font-size: clamp(2rem, 4vw, 3.5rem); }
-    .section-head p { max-width: 460px; margin: 0; color: var(--muted); }
-    .projects { display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px; }
-    .project {
-      position: relative;
-      min-height: 390px;
-      overflow: hidden;
-      padding: 30px;
-      border: 1px solid var(--line);
-      border-radius: 24px;
-      background: var(--surface);
-      transition: transform .25s ease, border-color .25s ease;
-    }
-    .project:hover { transform: translateY(-5px); border-color: rgba(139,124,255,.45); }
-    .project.featured { grid-column: span 7; }
-    .project.side { grid-column: span 5; }
-    .project.third { grid-column: span 5; }
-    .project.compact { grid-column: span 7; min-height: 330px; }
-    .project.wide { grid-column: span 12; min-height: 310px; }
-    .project-number { color: var(--accent-2); font-family: "Manrope"; font-size: .82rem; font-weight: 800; letter-spacing: .1em; }
-    .project h3 { margin-top: 55px; font-size: clamp(1.8rem, 4vw, 3.1rem); }
-    .project p { max-width: 570px; margin: 18px 0 0; color: var(--muted); }
-    .project-links { position: absolute; left: 30px; bottom: 28px; display: flex; gap: 20px; }
-    .text-link { color: #fff; font-size: .9rem; font-weight: 700; }
-    .text-link::after { content: " ↗"; color: var(--accent-2); }
-    .project-tags { position: absolute; top: 26px; right: 26px; display: flex; flex-wrap: wrap; justify-content: end; gap: 6px; max-width: 54%; }
-    .project-tags span { padding: 5px 9px; border-radius: 999px; color: var(--muted); background: rgba(255,255,255,.055); font-size: .7rem; }
-    .project.featured { background: linear-gradient(150deg, #17213a, #101729 62%); }
-    .project.side { background: linear-gradient(150deg, #172523, #101b20); }
-    .project.third { background: linear-gradient(150deg, #282019, #171625); }
-    .project.compact { background: linear-gradient(150deg, #18172b, #101729); }
-    .project.cobroflow { display: flex; flex-direction: column; min-height: 320px; background: linear-gradient(145deg, #123334, #101729 72%); }
-    .project.cobroflow .project-tags { position: static; justify-content: flex-start; max-width: none; margin-top: 18px; }
-    .project.cobroflow h3 { margin-top: 28px; }
-    .project.cobroflow p { max-width: 760px; }
-    .project.cobroflow .project-links { position: static; flex-wrap: wrap; gap: 16px 20px; margin-top: 28px; }
-    .project.cobroflow .demo-note { font-size: .82rem; margin-top: 12px; }
-    .proof-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-    .proof {
-      padding: 34px;
-      border-top: 1px solid var(--line);
-      background: linear-gradient(180deg, rgba(255,255,255,.025), transparent);
-    }
-    .proof span { color: var(--accent-2); font-family: "Manrope"; font-size: 2.7rem; font-weight: 800; }
-    .proof h3 { margin-top: 14px; font-size: 1.25rem; letter-spacing: -.02em; }
-    .proof p { margin-bottom: 0; color: var(--muted); }
-    .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    .skill-group { padding: 28px; border: 1px solid var(--line); border-radius: 20px; background: rgba(255,255,255,.025); }
-    .skill-group h3 { font-size: 1rem; letter-spacing: 0; }
-    .skill-group p { margin-bottom: 0; color: var(--muted); }
-    .contact-card {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      align-items: center;
-      gap: 40px;
-      padding: clamp(36px, 7vw, 80px);
-      border: 1px solid rgba(139,124,255,.28);
-      border-radius: 28px;
-      background: linear-gradient(135deg, rgba(139,124,255,.15), rgba(66,211,176,.06));
-    }
-    .contact-card h2 { max-width: 760px; font-size: clamp(2.25rem, 5vw, 4.3rem); }
-    .contact-card p { color: var(--muted); }
-    footer { display: flex; justify-content: space-between; gap: 20px; padding: 32px 0 48px; color: var(--muted); font-size: .84rem; }
-    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .55s ease, transform .55s ease; }
-    .reveal.visible { opacity: 1; transform: none; }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .reveal { opacity: 1; transform: none; transition: none; }
-      .project, .button { transition: none; }
-    }
-    @media (max-width: 880px) {
-      .nav-links a:not(.nav-cta) { display: none; }
-      .hero-grid, .contact-card { grid-template-columns: 1fr; }
-      .profile-card { min-height: 320px; }
-      .section-head { display: block; }
-      .section-head p { margin-top: 16px; }
-      .project.featured, .project.side, .project.third, .project.compact, .project.wide { grid-column: span 12; }
-      .skills-grid { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 580px) {
-      .wrap { width: min(calc(100% - 28px), var(--max)); }
-      .brand span:last-child { display: none; }
-      .hero { padding-top: 80px; }
-      .profile-card, .project { padding: 24px; }
-      .project h3 { margin-top: 74px; }
-      .project-links { left: 24px; bottom: 24px; }
-      .project-tags { top: 22px; right: 22px; }
-      .proof-grid { grid-template-columns: 1fr; }
-      footer { display: block; }
-    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
   </style>
 </head>
 <body>
-  <header class="nav-shell">
-    <nav class="wrap" aria-label="Navegación principal">
-      <a class="brand" href="#inicio" aria-label="Ir al inicio">
-        <span class="brand-mark">FA</span>
-        <span>Francisca Arredondo</span>
-      </a>
-      <div class="nav-links">
-        <a href="#proyectos">Proyectos</a>
-        <a href="#perfil">Perfil</a>
-        <a href="#stack">Stack</a>
-        <a class="nav-cta" href="#contacto">Hablemos</a>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="header">
+    <nav class="wrap nav" aria-label="Navegación principal">
+      <a class="brand" href="#inicio"><span class="mark" aria-hidden="true">FA</span>Francisca Arredondo</a>
+      <div class="navlinks">
+        <a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#stack">Stack</a><a href="#contacto">Contacto</a>
+        <a class="navcv" href="assets/CV_Francisca_Arredondo.pdf" target="_blank" rel="noopener">CV (PDF)</a>
       </div>
     </nav>
   </header>
-
-  <main>
-    <section class="hero" id="inicio">
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="nombre">
       <div class="wrap hero-grid">
         <div>
-          <p class="eyebrow">Full Stack Developer · Santiago, Chile</p>
-          <h1>Construyo productos web que funcionan <span>de punta a punta.</span></h1>
-          <p class="hero-copy">Diseño y desarrollo aplicaciones completas: interfaces claras, APIs seguras, datos bien estructurados y despliegues confiables. Convierto necesidades reales en productos que las personas pueden usar.</p>
+          <p class="eyebrow">Analista Programadora Computacional · Duoc UC</p>
+          <h1 id="nombre">Francisca<br>Arredondo.</h1>
+          <p class="hero-role">Desarrolladora Full Stack Junior</p>
+          <p class="hero-copy">Desarrollo interfaces con React y TypeScript, integro APIs y construyo aplicaciones completas con backend y bases de datos. Mi experiencia en e-commerce y mis proyectos personales me permiten abordar problemas reales desde la interfaz hasta el despliegue.</p>
           <div class="actions">
-            <a class="button" href="#proyectos">Ver proyectos</a>
-            <a class="button secondary" href="./assets/CV_Francisca_Arredondo.pdf" target="_blank" rel="noopener">Descargar CV</a>
+            <a class="btn" href="#proyectos">Ver proyectos <span aria-hidden="true">↓</span></a>
+            <a class="btn secondary" href="assets/CV_Francisca_Arredondo.pdf" download>Descargar CV <span aria-hidden="true">↗</span></a>
           </div>
-          <p class="availability"><i aria-hidden="true"></i>Disponible para oportunidades y nuevos desafíos</p>
+          <p class="location"><span class="dot" aria-hidden="true"></span> Disponible para oportunidades junior <span aria-hidden="true">·</span> Santiago, Chile</p>
         </div>
-        <aside class="profile-card" aria-label="Especialidades">
-          <span class="label">Mi enfoque</span>
-          <h2>Producto, código y experiencia de usuario.</h2>
-          <p>Me interesa construir soluciones útiles, mantenibles y listas para crecer, cuidando tanto el detalle visual como la arquitectura detrás de cada flujo.</p>
-          <div class="stack-list">
-            <span class="chip">React</span>
-            <span class="chip">TypeScript</span>
-            <span class="chip">Ruby on Rails</span>
-            <span class="chip">Node.js</span>
-            <span class="chip">Python</span>
-            <span class="chip">PostgreSQL</span>
-            <span class="chip">Supabase</span>
-            <span class="chip">Docker</span>
-          </div>
+        <aside class="hero-card" aria-label="Experiencia y enfoque">
+          <h2>Mi experiencia y enfoque</h2>
+          <dl>
+            <div><dt>Experiencia profesional</dt><dd>Frontend e integración de APIs en MultiStock</dd></div>
+            <div><dt>Formación</dt><dd>Analista Programadora Computacional, titulada en 2025</dd></div>
+            <div><dt>Proyecto destacado</dt><dd>CobroFlow · gestión B2B con Ruby on Rails</dd></div>
+          </dl>
+          <ul class="tags" aria-label="Tecnologías destacadas"><li>React</li><li>TypeScript</li><li>Ruby on Rails</li><li>PostgreSQL</li><li>APIs REST</li></ul>
         </aside>
       </div>
     </section>
-
-    <section class="section" id="proyectos">
+    <section class="section" id="proyectos" aria-labelledby="proyectos-title">
       <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <p class="eyebrow">Trabajo seleccionado</p>
-            <h2>Proyectos pensados como productos, no solo como código.</h2>
+        <div class="section-head"><div><p class="eyebrow">Portafolio técnico</p><h2 id="proyectos-title">Proyectos seleccionados</h2></div><p>Aplicaciones con casos de uso concretos, decisiones técnicas y código disponible para revisión.</p></div>
+        <article class="feature" id="cobroflow">
+          <div class="feature-top">
+            <div>
+              <span class="demo-label"><span class="dot" aria-hidden="true"></span> Proyecto destacado · Demo pública</span>
+              <h3>CobroFlow</h3>
+              <p class="subheading">Gestión B2B de cuentas por cobrar</p>
+              <p class="description">Sistema inspirado en la operación de una distribuidora chilena. Centraliza la cartera de facturas, pagos parciales, vencimientos, compromisos y conciliación bancaria para priorizar cobranzas con información trazable.</p>
+              <ul class="tags"><li>Ruby on Rails</li><li>PostgreSQL</li><li>Hotwire</li><li>RSpec</li><li>Docker</li></ul>
+              <div class="actions"><a class="btn" href="https://cobroflow-demo-hpbk.onrender.com/" target="_blank" rel="noopener">Explorar demo ↗</a><a class="btn secondary" href="https://github.com/franarredondom/CobroFlow" target="_blank" rel="noopener">Ver código ↗</a></div>
+              <p class="note">Acceso sin registro, de solo consulta y con datos ficticios. El servidor gratuito puede tardar en iniciar. Para probar operaciones de escritura, ejecuta la app localmente.</p>
+            </div>
+            <figure class="capture">
+              <a href="assets/cobroflow-dashboard.jpg" target="_blank" rel="noopener" aria-label="Ampliar captura real del resumen de cobranza de CobroFlow"><img src="assets/cobroflow-dashboard.jpg" width="1348" height="926" alt="Panel real de CobroFlow: saldo pendiente, cartera vencida, próximos vencimientos, pagos efectivos, antigüedad y conciliación bancaria, con datos ficticios."></a>
+              <figcaption>Captura real de la demo pública · 28 dic. 2026. <a href="assets/cobroflow-dashboard.jpg" target="_blank" rel="noopener">Ampliar</a></figcaption>
+            </figure>
           </div>
-          <p>Una selección que demuestra frontend, backend, integración de APIs, autenticación, persistencia, automatización y despliegue.</p>
+          <div class="evidence" aria-label="Evidencia técnica de CobroFlow">
+            <div><strong>47</strong><span>Pruebas RSpec aprobadas en CI</span></div>
+            <div><strong>3</strong><span>Roles con permisos diferenciados</span></div>
+            <div><strong>CI/CD</strong><span>GitHub Actions y despliegue en Render</span></div>
+          </div>
+          <div class="case">
+            <h4>El caso y las decisiones técnicas</h4>
+            <div class="case-grid">
+              <div><h5>Problema</h5><p>Una empresa necesita conocer cuánto le deben, distinguir pagos de compromisos y reducir el trabajo manual al revisar abonos bancarios.</p></div>
+              <div><h5>Solución</h5><p>Flujo de cartera, importación CSV, pagos parciales y reversas, conciliación de abonos, alertas de vencimiento y bitácora de operaciones.</p></div>
+              <div><h5>Implementación</h5><p>Rails MVC y servicios para las reglas de negocio, transacciones, validaciones, autorización por rol y aislamiento por empresa. Pruebas unitarias y de solicitudes.</p></div>
+            </div>
+            <div class="case-links">
+              <a class="text-link" href="https://github.com/franarredondom/CobroFlow/blob/main/docs/arquitectura.md" target="_blank" rel="noopener">Arquitectura</a>
+              <a class="text-link" href="https://github.com/franarredondom/CobroFlow/blob/main/docs/escenario.md" target="_blank" rel="noopener">Escenario de negocio</a>
+              <a class="text-link" href="https://github.com/franarredondom/CobroFlow/actions/runs/52399626303" target="_blank" rel="noopener">Resultados de CI</a>
+            </div>
+          </div>
+        </article>
+        <div class="project-grid">
+          <article class="project">
+            <p class="type">Aplicación full stack</p><h3>PulseOps</h3>
+            <p>Auditoría técnica y monitoreo HTTP de sitios reales. Integra autenticación, informes persistentes, recomendaciones e incidentes automáticos con aislamiento por usuario.</p>
+            <ul class="tags"><li>React</li><li>FastAPI</li><li>PostgreSQL</li><li>Supabase</li></ul>
+            <div class="links"><a class="text-link" href="https://pulseops-dashboard.onrender.com/" target="_blank" rel="noopener">Aplicación ↗</a><a class="text-link" href="https://github.com/franarredondom/PulseOps" target="_blank" rel="noopener">Código ↗</a></div>
+            <p class="project-status">Requiere cuenta de usuario.</p>
+          </article>
+          <article class="project">
+            <p class="type">Aplicación full stack</p><h3>Jornada+</h3>
+            <p>Registro de jornadas, turnos nocturnos y horas extra con cálculos estimados, historial editable, resúmenes semanales y exportación a Excel.</p>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>Fastify</li><li>PostgreSQL</li></ul>
+            <div class="links"><a class="text-link" href="https://github.com/franarredondom/Jornada-" target="_blank" rel="noopener">Código y documentación ↗</a></div>
+          </article>
+          <article class="project">
+            <p class="type">Proyecto de título</p><h3>SICAVET</h3>
+            <p>Gestión clínica veterinaria con agenda, fichas de mascotas, exámenes, inventario, boletas y flujos diferenciados para profesionales, laboratorio, recepción y tutores.</p>
+            <ul class="tags"><li>React</li><li>Firebase</li><li>Firestore</li><li>Ant Design</li></ul>
+            <div class="links"><a class="text-link" href="https://github.com/franarredondom/Sinavet" target="_blank" rel="noopener">Código y documentación ↗</a></div>
+          </article>
+          <article class="project">
+            <p class="type">Integración de fuentes de datos</p><h3>ComparaYa</h3>
+            <p>Comparador de precios para Chile. Busca productos, normaliza las ofertas y ordena los resultados en pesos chilenos con enlaces directos a comercios.</p>
+            <ul class="tags"><li>Next.js</li><li>React</li><li>TypeScript</li></ul>
+            <div class="links"><a class="text-link" href="https://github.com/franarredondom/ComparaYa" target="_blank" rel="noopener">Código y documentación ↗</a></div>
+          </article>
+          <article class="project">
+            <p class="type">Desafío técnico</p><h3>Besimplit</h3>
+            <p>Gestor de tareas con operaciones CRUD, API REST y componentes dinámicos sin recargar la página. Implementación enfocada en funcionalidad y claridad del código.</p>
+            <ul class="tags"><li>Python</li><li>Django</li><li>HTMX</li><li>SQLite</li></ul>
+            <div class="links"><a class="text-link" href="https://github.com/franarredondom/Desafio-Besimplit" target="_blank" rel="noopener">Código y documentación ↗</a></div>
+          </article>
+          <article class="project">
+            <p class="type">Proyecto académico móvil</p><h3>DestinApp</h3>
+            <p>Aplicación híbrida de transporte que conecta pasajeros con conductores, con autenticación, solicitudes de viaje, roles y selección de destino en un mapa.</p>
+            <ul class="tags"><li>Ionic</li><li>Angular</li><li>TypeScript</li><li>Firebase</li></ul>
+            <div class="links"><a class="text-link" href="https://github.com/franarredondom/DestinApp" target="_blank" rel="noopener">Código y documentación ↗</a></div>
+          </article>
         </div>
-
-        <div class="projects">
-          <article class="project wide cobroflow reveal">
-            <span class="project-number">COBROFLOW</span>
-            <div class="project-tags"><span>Ruby</span><span>Ruby on Rails</span><span>PostgreSQL</span><span>Hotwire</span><span>RSpec</span></div>
-            <h3>Gestión de cuentas por cobrar, de punta a punta.</h3>
-            <p>Aplicación B2B inspirada en la operación de una distribuidora chilena. Centraliza facturas y pagos parciales, controla vencimientos y compromisos de pago, e incorpora conciliación bancaria por CSV, roles, aislamiento entre empresas y trazabilidad de operaciones.</p>
-            <p>Proyecto de portafolio con reglas de negocio, pruebas automatizadas y despliegue en Render.</p>
-            <div class="project-links">
-              <a class="text-link" href="https://cobroflow-demo-hpbk.onrender.com/" target="_blank" rel="noopener">Explorar demo</a>
-              <a class="text-link" href="https://github.com/franarredondom/CobroFlow" target="_blank" rel="noopener">Código y documentación</a>
-            </div>
-            <p class="demo-note">Demo de solo consulta con datos ficticios. El primer acceso puede tardar mientras se inicia el servidor.</p>
+        <p class="note" style="margin-top:16px">También desarrollé CazaOfertas CL, un MVP de monitoreo de precios con Node.js, SQLite y alertas por Telegram. Su repositorio no está disponible públicamente.</p>
+      </div>
+    </section>
+    <section class="section" id="experiencia" aria-labelledby="experiencia-title">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow">Trayectoria</p><h2 id="experiencia-title">Experiencia y formación</h2></div></div>
+        <div class="experience-grid">
+          <article class="panel experience">
+            <div class="company"><h3>Desarrolladora Frontend</h3><span class="date">Abril – junio 2025</span></div>
+            <p class="employer">Ofertas Imperdibles SpA · MultiStock · Práctica profesional</p>
+            <p class="description">Trabajé en una plataforma SaaS de gestión de catálogo y stock para WooCommerce y Mercado Libre, transformando requerimientos comerciales en funcionalidades web y colaborando con el equipo backend.</p>
+            <ul class="contributions">
+              <li>Desarrollo de interfaces con React y TypeScript, integración de APIs REST y colaboración con backend en Laravel.</li>
+              <li>Implementación de carga masiva y sincronización de productos, incluyendo la resolución de un problema crítico de validación que bloqueaba publicaciones.</li>
+              <li>Refactorización de componentes reutilizables, documentación y trabajo colaborativo bajo Scrum.</li>
+            </ul>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>Laravel</li><li>APIs REST</li><li>Scrum</li></ul>
+            <div class="case-links"><a class="text-link" href="https://github.com/franarredondom/Multi-Stock-Sync" target="_blank" rel="noopener">Repositorio de componentes relacionado ↗</a></div>
           </article>
-
-          <article class="project featured reveal">
-            <span class="project-number">01 / COMPARAYA</span>
-            <div class="project-tags"><span>React</span><span>Next.js</span><span>APIs REST</span></div>
-            <h3>Busca una vez. Compra mejor.</h3>
-            <p>Comparador de precios para Chile conectado a SoloTodo y Mercado Libre. Normaliza precio, stock, condición y despacho, destaca la alternativa más conveniente y conserva el enlace a cada publicación original.</p>
-            <div class="project-links">
-              <a class="text-link" href="https://github.com/franarredondom/ComparaYa" target="_blank" rel="noopener">Código</a>
-            </div>
-          </article>
-
-          <article class="project side reveal">
-            <span class="project-number">02 / PULSEOPS</span>
-            <div class="project-tags"><span>React</span><span>FastAPI</span><span>PostgreSQL</span></div>
-            <h3>Observabilidad web convertida en decisiones claras.</h3>
-            <p>Plataforma privada de auditoría técnica y monitoreo HTTP. Analiza SEO, rendimiento, seguridad y disponibilidad; guarda informes por usuario y registra incidentes automáticamente.</p>
-            <div class="project-links">
-              <a class="text-link" href="https://pulseops-dashboard.onrender.com/" target="_blank" rel="noopener">Ver producto</a>
-              <a class="text-link" href="https://github.com/franarredondom/PulseOps" target="_blank" rel="noopener">Código</a>
-            </div>
-          </article>
-
-          <article class="project third reveal">
-            <span class="project-number">03 / JORNADA+</span>
-            <div class="project-tags"><span>React</span><span>Fastify</span><span>PostgreSQL</span></div>
-            <h3>Control laboral simple y personal.</h3>
-            <p>Aplicación para registrar jornadas, turnos nocturnos y horas extra. Calcula montos estimados, presenta resúmenes semanales y exporta el historial a Excel.</p>
-            <div class="project-links">
-              <a class="text-link" href="https://github.com/franarredondom/Jornada-" target="_blank" rel="noopener">Código</a>
-            </div>
-          </article>
-
-          <article class="project compact reveal">
-            <span class="project-number">04 / CAZAOFERTAS CL</span>
-            <div class="project-tags"><span>Node.js</span><span>SQLite</span><span>Telegram</span></div>
-            <h3>Precios bajo vigilancia.</h3>
-            <p>MVP que monitorea productos, construye un historial de precios y detecta caídas anormales. Incluye revisiones automáticas y alertas de ofertas por Telegram.</p>
-            <div class="project-links">
-              <a class="text-link" href="https://github.com/franarredondom/Jornada-/tree/main/CazaOfertas" target="_blank" rel="noopener">Código</a>
-            </div>
-          </article>
-
-          <article class="project wide reveal">
-            <span class="project-number">05 / OTROS PROYECTOS</span>
-            <div class="project-tags"><span>Angular</span><span>Ionic</span><span>Firebase</span></div>
-            <h3>DestinApp y colaboraciones frontend.</h3>
-            <p>Aplicación móvil híbrida de transporte con autenticación, roles y mapas; además de experiencia colaborando en interfaces y consumo de APIs para productos de gestión.</p>
-            <div class="project-links">
-              <a class="text-link" href="https://github.com/franarredondom/DestinApp" target="_blank" rel="noopener">DestinApp</a>
-              <a class="text-link" href="https://github.com/franarredondom/Multi-Stock-Sync" target="_blank" rel="noopener">Multi-Stock-Sync</a>
-            </div>
-          </article>
+          <aside class="panel education" aria-label="Formación y certificaciones">
+            <h3>Duoc UC</h3><p class="degree">Analista Programador Computacional</p><p>2023 – diciembre 2025 · Titulada</p>
+            <hr><h3>Formación complementaria</h3><p>AWS She Builds (2025)</p><p>Scrum Foundation · CertiProf</p>
+            <hr><h3>Currículum completo</h3><a class="text-link" href="assets/CV_Francisca_Arredondo.pdf" target="_blank" rel="noopener">Consultar CV (PDF) ↗</a>
+          </aside>
         </div>
       </div>
     </section>
-
-    <section class="section" id="perfil">
+    <section class="section" id="stack" aria-labelledby="stack-title">
       <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <p class="eyebrow">Cómo trabajo</p>
-            <h2>Una mirada completa al desarrollo.</h2>
-          </div>
-        </div>
-        <div class="proof-grid">
-          <article class="proof reveal"><span>01</span><h3>Pienso primero en el problema</h3><p>Traduzco necesidades en flujos simples y funcionalidades concretas antes de elegir herramientas.</p></article>
-          <article class="proof reveal"><span>02</span><h3>Construyo experiencias coherentes</h3><p>Desarrollo interfaces responsivas, accesibles y claras, conectadas a datos reales.</p></article>
-          <article class="proof reveal"><span>03</span><h3>Cuido lo que ocurre detrás</h3><p>Trabajo con APIs, autenticación, bases de datos y validaciones para crear productos confiables.</p></article>
-          <article class="proof reveal"><span>04</span><h3>Llevo el producto a producción</h3><p>Integro pruebas, variables de entorno, automatización y despliegue como parte del desarrollo.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="stack">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <p class="eyebrow">Capacidades técnicas</p>
-            <h2>Herramientas para construir y entregar.</h2>
-          </div>
-        </div>
+        <div class="section-head"><div><p class="eyebrow">Competencias técnicas</p><h2 id="stack-title">Tecnologías y prácticas</h2></div><p>Experiencia profesional en frontend y formación aplicada en proyectos full stack.</p></div>
         <div class="skills-grid">
-          <article class="skill-group reveal"><h3>Frontend</h3><p>React, Angular, Ionic, TypeScript, JavaScript, HTML, CSS, Tailwind y diseño responsivo.</p></article>
-          <article class="skill-group reveal"><h3>Backend y datos</h3><p>Ruby on Rails, Node.js, Fastify, Python, FastAPI, APIs REST, PostgreSQL, MySQL, MongoDB, Firebase y Supabase.</p></article>
-          <article class="skill-group reveal"><h3>Entrega y calidad</h3><p>Git, GitHub Actions, Docker, CI/CD, pruebas automatizadas, Render, Vercel y buenas prácticas de seguridad.</p></article>
+          <article class="panel skill"><h3>Frontend</h3><p>Principal área de experiencia profesional.</p><ul class="tags"><li>React</li><li>TypeScript</li><li>JavaScript</li><li>Next.js</li><li>Angular</li><li>HTML y CSS</li><li>Tailwind CSS</li></ul></article>
+          <article class="panel skill"><h3>Backend y datos</h3><p>Integración y desarrollo en proyectos.</p><ul class="tags"><li>Ruby on Rails</li><li>Laravel</li><li>FastAPI</li><li>Fastify</li><li>Node.js</li><li>Django</li><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>Firebase</li></ul></article>
+          <article class="panel skill"><h3>Calidad y entrega</h3><p>Pruebas, trabajo colaborativo y despliegue.</p><ul class="tags"><li>Git</li><li>GitHub Actions</li><li>RSpec</li><li>Postman</li><li>Docker</li><li>Render</li><li>Vercel</li><li>Scrum</li></ul></article>
         </div>
       </div>
     </section>
-
-    <section class="section" id="contacto">
+    <section class="section" id="contacto" aria-labelledby="contacto-title">
       <div class="wrap">
-        <div class="contact-card reveal">
-          <div>
-            <p class="eyebrow">Contacto</p>
-            <h2>¿Tienes una oportunidad o un proyecto en mente?</h2>
-            <p>Conversemos sobre cómo puedo aportar a tu equipo o producto.</p>
-          </div>
-          <div class="actions">
-            <a class="button" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=fran.arredondom@gmail.com" target="_blank" rel="noopener">Escríbeme por Gmail</a>
-            <a class="button secondary" href="https://www.linkedin.com/in/franarredondom/" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="button secondary" href="https://github.com/franarredondom" target="_blank" rel="noopener">GitHub</a>
-          </div>
+        <div class="contact">
+          <div><p class="eyebrow">Contacto</p><h2 id="contacto-title">Conversemos sobre oportunidades de desarrollo.</h2><p>Interesada en roles junior de Frontend y Full Stack.</p><a class="email" href="mailto:fran.arredondom@gmail.com">fran.arredondom@gmail.com</a></div>
+          <div class="actions"><a class="btn" href="mailto:fran.arredondom@gmail.com">Enviar correo</a><a class="btn secondary" href="https://www.linkedin.com/in/franarredondom/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn secondary" href="https://github.com/franarredondom" target="_blank" rel="noopener">GitHub ↗</a></div>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="wrap">
-    <span>© <span id="year"></span> Francisca Arredondo M.</span>
-    <span>Diseñado y desarrollado en Santiago, Chile.</span>
-  </footer>
-
+  <footer><div class="wrap footer-inner"><span>© <span id="year">2026</span> Francisca Arredondo M.</span><span>Desarrolladora Full Stack · Santiago, Chile</span></div></footer>
   <!-- Analítica opcional: se activa al configurar analytics/config.js -->
   <script src="analytics/config.js"></script>
   <script src="analytics/tracker.js" defer></script>
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
-  </script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
